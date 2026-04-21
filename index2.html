@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Recommendations</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<header class="lane1">
+    <section class="navcontainer">
+        <div class="titlebg">Book Recommendations</div>
+        <div>About us</div>
+        <div>About us</div>
+        <div>About us</div>
+    </section>
+
+    <section class="logo">
+        <button id="lightbutton">
+            <i class="fa-solid fa-crow"></i>
+        </button>
+    </section>
+</header>
+
+<header class="subheader">
+    <div class="banner">
+        <!-- You can put text, an image, or both -->
+        <img src="bookban.jpg" alt="Banner">
+    </div>
+</header>
+
+
+<section class="duocontainer">
+
+    <div class="categories">
+        <button class="catbtn" data-filter="fantasy">Fantasy</button>
+        <button class="catbtn" data-filter="dark">Dark</button>
+        <button class="catbtn" data-filter="survival">Survival</button>
+        <button class="catbtn" data-filter="timetravel">Timetravel</button>
+        <button class="catbtn" data-filter="mech">Mech</button>
+        <button class="catbtn" data-filter="all">All</button>
+    </div>
+
+    <div class="searchbar">
+        <input id="searchingbar" type="text" placeholder="Search..." onkeyup="filterItems()">
+        <i class="fa fa-search"></i>
+    </div>
+
+    <div class="containerbox">
+
+        <!-- BOOK CARD -->
+        <div class="book" data-title="Tyrant of the Tower Defense Game" data-category="survival">
+            <img src="tyrant.webp">
+            <div class="booktitles">Tyrant of the Tower Defense Game</div>
+        </div>
+
+        <div class="book" data-title="Miracles of the Namiya General Store" data-category="timetravel">
+            <img src="miracles.jpg">
+            <div class="booktitles">Miracles of the Namiya General Store</div>
+        </div>
+
+        <div class="book" data-title="Surviving the Game as a Barbarian" data-category="survival">
+            <img src="barbarian.webp">
+            <div class="booktitles">Surviving the Game as a Barbarian</div>
+        </div>
+
+        <div class="book" data-title="Deathnote" data-category="dark">
+            <img src="deathnote.jpg">
+            <div class="booktitles">Deathnote</div>
+        </div>
+
+        <div class="book" data-title="Omniscent Reader" data-category="fantasy">
+            <img src="omniscent.webp">
+            <div class="booktitles">Omniscent Reader</div>
+        </div>
+
+        <div class="book" data-title="Code Geass" data-category="mech">
+            <img src="geass.jpg">
+            <div class="booktitles">Code Geass</div>
+        </div>
+
+        <div class="book" data-title="Solo Leveling" data-category="fantasy">
+            <img src="solo.jpg">
+            <div class="booktitles">Solo Leveling</div>
+        </div>
+
+    </div>
+</section>
+
+
+<script src="main2.js"></script>
+</body>
+</html>
